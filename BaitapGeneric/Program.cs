@@ -3,18 +3,18 @@
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai4
-        List<int> numbers = new List<int> { 1, 2, 3, 4, 5 };
-        int count = 0;
-        foreach (int num in numbers)
-        {
-            if (num % 2 == 0)
-            {
-                count++;
-            }
+        //Bai5
+        List<string> list = new List<string>()
+        { "An", "Binh", "Chi","Dung" };
+        Console.WriteLine("Nhap ten can xoa: ");
+        string name = Console.ReadLine();
+        if (list.Remove(name)) {
+            Console.WriteLine("Da xoa thanh cong");
         }
-
-        Console.WriteLine("So luong so chan: " + count);
+        else
+        {
+            Console.WriteLine("Khong tim thay ten can xoa");
+        }
         Console.ReadLine();
     }
   
