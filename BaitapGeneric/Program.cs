@@ -3,18 +3,19 @@
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai1 
+        //Bai4
         List<int> numbers = new List<int> { 1, 2, 3, 4, 5 };
-        foreach (int number in numbers)
+        int count = 0;
+        foreach (int num in numbers)
         {
-            if (number > max)
+            if (num % 2 == 0)
             {
-                max = number;
+                count++;
             }
         }
-        Console.WriteLine("Max: " + max);
-        Console.ReadLine();
 
+        Console.WriteLine("So luong so chan: " + count);
+        Console.ReadLine();
     }
   
 }
