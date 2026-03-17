@@ -7,8 +7,13 @@
         List<int> numbers = new List<int> { 1, 2, 3, 4, 5 };
         foreach (int number in numbers)
         {
-            Console.WriteLine(number);
+            if (number > max)
+            {
+                max = number;
+            }
         }
+        Console.WriteLine("Max: " + max);
+        Console.ReadLine();
 
     }
   
