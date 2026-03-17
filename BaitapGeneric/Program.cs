@@ -3,17 +3,16 @@
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai5
+        //Bai6
         List<string> list = new List<string>()
         { "An", "Binh", "Chi","Dung" };
-        Console.WriteLine("Nhap ten can xoa: ");
         string name = Console.ReadLine();
-        if (list.Remove(name)) {
-            Console.WriteLine("Da xoa thanh cong");
+        if (list.Contains(name)) {
+            Console.WriteLine("Co ten trong list");
         }
         else
         {
-            Console.WriteLine("Khong tim thay ten can xoa");
+            Console.WriteLine("Khong co ten trong list");
         }
         Console.ReadLine();
     }
