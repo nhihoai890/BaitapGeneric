@@ -3,12 +3,27 @@
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai1 
-        List<int> numbers = new List<int> { 1, 2, 3, 4, 5 };
-        foreach (int number in numbers)
+        //Bai2
+        List<int> numbers = new List<int>();
+
+        Console.Write("Nhap so luong phan tu: ");
+        int n = int.Parse(Console.ReadLine());
+
+        for (int i = 0; i < n; i++)
         {
-            Console.WriteLine(number);
+            Console.Write($"Nhap so thu {i + 1}: ");
+            int x = int.Parse(Console.ReadLine());
+            numbers.Add(x);
         }
+
+        int sum = 0;
+        foreach (int num in numbers)
+        {
+            sum += num;
+        }
+
+        Console.WriteLine("Tong = " + sum);
+        Console.ReadLine();
 
     }
   
