@@ -1,34 +1,30 @@
 ﻿
-using BaitapGeneric;
 
 class Program
 {
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai14
-        List<Student> students = new List<Student>()
-{
-    new Student { Id = 1, Name = "An" },
-    new Student { Id = 2, Name = "Binh" },
-    new Student { Id = 3, Name = "Cuong" }
-};
+        //Bai15
+        Dictionary<string, string> dict = new Dictionary<string, string>();
 
-        Console.WriteLine("Nhap ID sinh vien can xoa: ");
-        int id = int.Parse(Console.ReadLine());
-        Student found = students.Find(s => s.Id == id);
-        if (found != null){
-            students.Remove(found);
-            Console.WriteLine("Da xoa");
+        dict.Add("hello", "xin chao");
+        dict.Add("cat", "con meo");
+        dict.Add("dog", "con cho");
+
+        Console.Write("Nhap tu tieng Anh: ");
+        string word = Console.ReadLine();
+
+        if (dict.ContainsKey(word))
+        {
+            Console.WriteLine("Nghia: " + dict[word]);
         }
         else
         {
-            Console.WriteLine("Khong tim thay sinh vien");
+            Console.WriteLine("Khong tim thay");
         }
         Console.ReadLine();
 
     }
-    
-
   
 }
