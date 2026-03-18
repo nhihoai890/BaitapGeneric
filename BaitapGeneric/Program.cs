@@ -1,17 +1,22 @@
-﻿class Program
+﻿
+class Program
 {
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai9
-       List<int> listInt = new List<int>() {1,1,2,2,3,3,4,4,5,5};
-       List<int> newList = listInt.Distinct().ToList();
-       
-        foreach (var item in newList)
+        //Bai10
+        List <int> numbers = new List<int>() { 1,2,3,4,5};
+        int min = numbers[0];
+        foreach(int n in numbers)
         {
-            Console.WriteLine(item + "");
+            if(n < min)
+            {
+                min = n;
+            }
         }
+        Console.WriteLine("So nho nhat: " + min);
         Console.ReadLine();
+
     }
   
 }
