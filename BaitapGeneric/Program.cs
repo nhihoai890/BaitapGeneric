@@ -5,25 +5,28 @@ class Program
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai15
-        Dictionary<string, string> dict = new Dictionary<string, string>();
-
-        dict.Add("hello", "xin chao");
-        dict.Add("cat", "con meo");
-        dict.Add("dog", "con cho");
-
-        Console.Write("Nhap tu tieng Anh: ");
-        string word = Console.ReadLine();
-
-        if (dict.ContainsKey(word))
+        //Bai16
+        Console.WriteLine("Nhap chuoi: ");
+        string input = Console.ReadLine();
+        Dictionary<char, int> count = new Dictionary<char, int>();
+        foreach (char c in input)
         {
-            Console.WriteLine("Nghia: " + dict[word]);
+            if (count.ContainsKey(c))
+            {
+                count[c]++;
+            }
+            else
+            {
+                count[c] = 1;
+            }
         }
-        else
+
+        foreach (var item in count)
         {
-            Console.WriteLine("Khong tim thay");
+            Console.WriteLine($"{item.Key} : {item.Value}");
         }
-        Console.ReadLine();
+        Console.ReadKey();
+
 
     }
   
