@@ -1,38 +1,37 @@
 ﻿
 
+using BaitapGeneric;
+
 class Program
 {
     static void Main(string[] args)
     {   //Phan Mai Hoài Nhi
         //22115141122112
-        //Bai17
-        List<int> numbers = new List<int> { 1, 2, 2, 3, 3, 3, 4 };
+        //Bai18
+        List<Student> students = new List<Student>()
+{
+    new Student { Name = "An", Score = 7.5 },
+    new Student { Name = "Binh", Score = 9.0 },
+    new Student { Name = "Chi", Score = 8.0 }
+};
+        double max = students[0].Score;
 
-        Dictionary<int, int> count = new Dictionary<int, int>();
-
-        foreach (int n in numbers)
+        foreach (Student s in students)
         {
-            if (count.ContainsKey(n))
-                count[n]++;
-            else
-                count[n] = 1;
-        }
-
-        int maxCount = 0;
-        int result = 0;
-
-        foreach (var item in count)
-        {
-            if (item.Value > maxCount)
+            if (s.Score > max)
             {
-                maxCount = item.Value;
-                result = item.Key;
+                max = s.Score;
             }
         }
 
-        Console.WriteLine("So xuat hien nhieu nhat: " + result);
+        foreach (Student s in students)
+        {
+            if (s.Score == max)
+            {
+                Console.WriteLine($"{s.Name} - {s.Score}");
+            }
+        }
         Console.ReadKey();
-
 
     }
   
